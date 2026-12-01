@@ -1,0 +1,62 @@
+name: gold_valuation_app
+description: "Gold Valuation Professional App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.2
+
+  # Supabase
+  supabase_flutter: ^2.8.4
+
+  # HTTP client — socket-level connection timeout
+  http: ^1.2.2
+
+  # Local Storage (Settings)
+  shared_preferences: ^2.3.3
+
+  # PDF Generation
+  pdf: ^3.11.1
+  printing: ^5.13.2
+
+  # File Picker (Shop Logo)
+  file_picker: ^8.1.7
+
+  # Share Plus (WhatsApp/Email share)
+  share_plus: ^10.1.4
+
+  # Path Provider
+  path_provider: ^2.1.5
+
+  # UUID
+  uuid: ^4.5.1
+
+  # Intl (date/number formatting)
+  intl: ^0.20.2
+
+  # Image Picker for logo
+  image_picker: ^1.1.2
+
+  # Excel export
+  excel: ^4.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
